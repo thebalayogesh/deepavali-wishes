@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🪔 Happy Diwali 2025 | Light Up the Sky</title>
+
+    <!-- 🔗 Open Graph for WhatsApp/Facebook -->
+    <meta property="og:title" content="🪔 Happy Diwali 2025 Wishes 🎇" />
+    <meta
+      property="og:description"
+      content="Light up your screen with Diwali joy! Tap to see your surprise 🔥"
+    />
+    <meta
+      property="og:image"
+      content="https://yourdomain.pages.dev/preview.jpg"
+    />
+    <meta property="og:url" content="https://yourdomain.pages.dev/" />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#ff9800" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body
+    class="flex flex-col items-center justify-center min-h-screen text-center bg-black overflow-auto relative"
+  >
+    <canvas id="fireworks"></canvas>
+
+    <div
+      id="mainCard"
+      class="relative z-10 max-w-md w-full text-white px-6 py-8 rounded-2xl bg-opacity-10 backdrop-blur-md hidden animate-fadeIn"
+    >
+      <h1 class="text-5xl font-extrabold mb-4 glow-text">
+        🎆 Happy Diwali 2025 🎆
+      </h1>
+      <p class="text-lg mb-3">
+        Wishing you endless light, love, and laughter this Diwali ✨
+      </p>
+      <p class="text-xl font-semibold text-yellow-300 mb-6" id="nameDisplay">
+        From, Your Friend 🪔
+      </p>
+
+      <button
+        id="shareBtn"
+        class="bg-orange-500 hover:bg-orange-600 py-2 px-6 rounded-full font-bold mb-4"
+      >
+        📤 Share My Wish
+      </button>
+
+      <div class="bg-white bg-opacity-20 rounded-xl p-4">
+        <div id="affiliateBox" class="mt-4 hidden">
+          <h3 class="text-sm font-semibold mb-2 text-yellow-200">
+            🎁 Diwali Gift Picks
+          </h3>
+          <div id="giftLinks" class="flex flex-col gap-2"></div>
+        </div>
+
+        <p class="text-sm text-yellow-200 mb-2">
+          💫 Create your own viral Diwali page
+        </p>
+        <input
+          id="yourName"
+          type="text"
+          placeholder="Enter your name"
+          class="text-center w-full rounded-lg p-2 text-black outline-none mb-2"
+        />
+        <button
+          id="generateLink"
+          class="bg-green-500 hover:bg-green-600 text-white w-full py-2 rounded-lg font-semibold"
+        >
+          🎇 Generate My Link
+        </button>
+        <div id="shareLinks" class="hidden mt-3">
+          <a
+            id="whatsappShare"
+            target="_blank"
+            class="block bg-green-600 text-white py-2 rounded-lg mb-2"
+            >📱 Share on WhatsApp</a
+          >
+          <button
+            id="copyLink"
+            class="block bg-blue-600 text-white w-full py-2 rounded-lg"
+          >
+            📋 Copy Link
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Start Screen -->
+    <div
+      id="startScreen"
+      class="absolute inset-0 flex flex-col items-center justify-center bg-black text-white z-20"
+    >
+      <h2 class="text-3xl font-bold mb-4">🪔 Tap to Light the Diyas 🪔</h2>
+      <button
+        id="startBtn"
+        class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 px-6 rounded-full"
+      >
+        ✨ Start Celebration
+      </button>
+    </div>
+
+    <audio id="bgMusic" src="bg-music.mp3" loop></audio>
+    <audio id="crackerSound" src="cracker.mp3"></audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
