@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -8,14 +8,23 @@
 
     <!-- Open Graph meta tags for sharing -->
     <meta property="og:title" content="🪔 Happy Diwali 2025 Wishes 🎇" />
-    <meta property="og:description" content="Light up your screen with Diwali joy! Tap to see your surprise 🔥" />
-    <meta property="og:image" content="https://yourdomain.pages.dev/preview.jpg" />
+    <meta
+      property="og:description"
+      content="Light up your screen with Diwali joy! Tap to see your surprise 🔥"
+    />
+    <meta
+      property="og:image"
+      content="https://yourdomain.pages.dev/preview.jpg"
+    />
     <meta property="og:url" content="https://yourdomain.pages.dev/" />
     <meta property="og:type" content="website" />
     <!-- <meta name="theme-color" content="#ff9800" /> -->
 
     <!-- Tailwind CSS for rapid classes + inline style overrides -->
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
     <style>
       /* Global resets & typography */
       body {
@@ -24,7 +33,7 @@
         overflow: hidden;
         background: #0a0a0a; /* deeper background for contrast */
         color: #f9f9f9;
-        font-family: 'Segoe UI', 'Roboto', sans-serif;
+        font-family: "Segoe UI", "Roboto", sans-serif;
         line-height: 1.4;
       }
 
@@ -41,10 +50,7 @@
 
       /* Glow text effect for major headings */
       .glow-text {
-        text-shadow:
-          0 0 8px #ffe230,
-          0 0 16px #ffca28,
-          0 0 24px #ffb300;
+        text-shadow: 0 0 8px #ffe230, 0 0 16px #ffca28, 0 0 24px #ffb300;
         animation: glow 3s infinite alternate;
       }
       @keyframes glow {
@@ -104,10 +110,10 @@
         width: 90%;
         margin: 0 auto;
         padding: 2rem;
-        background: rgba(255,255,255,0.03);
-        border: 1px solid rgba(255,255,255,0.1);
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.1);
         border-radius: 16px;
-        box-shadow: 0 8px 36px rgba(0,0,0,0.6);
+        box-shadow: 0 8px 36px rgba(0, 0, 0, 0.6);
         /* backdrop-filter: blur(8px); */
         text-align: center;
       }
@@ -122,10 +128,11 @@
         margin-bottom: 1rem;
         outline: none;
         /* subtle inner shadow */
-        box-shadow: inset 0 2px 6px rgba(0,0,0,0.3);
+        box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.3);
       }
 
-      button, a.button-like {
+      button,
+      a.button-like {
         display: inline-block;
         font-size: 1rem;
         font-weight: 600;
@@ -135,9 +142,10 @@
         cursor: pointer;
         transition: transform 0.2s, box-shadow 0.2s;
       }
-      button:hover, a.button-like:hover {
+      button:hover,
+      a.button-like:hover {
         transform: translateY(-2px);
-        box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
       }
 
       /* Specific button colours */
@@ -158,7 +166,8 @@
       }
 
       /* Share links & affiliate box container */
-      #shareLinks a, #shareLinks button {
+      #shareLinks a,
+      #shareLinks button {
         width: 100%;
         margin-bottom: 0.5rem;
       }
@@ -176,7 +185,7 @@
         padding: 1.5rem;
         border: 2px solid #ffe230;
         border-radius: 12px;
-        background: rgba(255,255,255,0.04);
+        background: rgba(255, 255, 255, 0.04);
       }
 
       /* Gift links grid */
@@ -210,7 +219,7 @@
       }
       #giftLinks a:hover {
         transform: scale(1.03);
-        box-shadow: 0 8px 20px rgba(255,230,50,0.35);
+        box-shadow: 0 8px 20px rgba(255, 230, 50, 0.35);
       }
 
       /* Responsive & utility tweaks */
@@ -222,39 +231,91 @@
           font-size: 2.5rem;
         }
       }
-
     </style>
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-EGD91BRRMR"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-EGD91BRRMR");
+    </script>
   </head>
 
-  <body class="flex flex-col items-center justify-center min-h-screen text-center relative">
-
+  <body
+    class="flex flex-col items-center justify-center min-h-screen text-center relative"
+  >
     <!-- Fireworks Canvas Layer -->
     <canvas id="fireworks"></canvas>
 
     <!-- Main Wish Card (initially hidden) -->
-    <div id="mainCard" class="relative z-10 max-w-md w-full px-6 py-8 rounded-2xl bg-black bg-opacity-50 backdrop-blur-md hidden animate-fadeIn">
-      <h1 class="text-5xl font-extrabold mb-4 glow-text">🎆 Happy Diwali 2025 🎆</h1>
-      <p class="text-lg mb-3">Wishing you endless light, love, and laughter this Diwali ✨</p>
-      <p class="text-xl font-semibold text-yellow-300 mb-6" id="nameDisplay">From, Your Friend 🪔</p>
+    <div
+      id="mainCard"
+      class="relative z-10 max-w-md w-full px-6 py-8 rounded-2xl bg-black bg-opacity-50 backdrop-blur-md hidden animate-fadeIn"
+    >
+      <h1 class="text-5xl font-extrabold mb-4 glow-text">
+        🎆 Happy Diwali 2025 🎆
+      </h1>
+      <p class="text-lg mb-3">
+        Wishing you endless light, love, and laughter this Diwali ✨
+      </p>
+      <p class="text-xl font-semibold text-yellow-300 mb-6" id="nameDisplay">
+        From, Your Friend 🪔
+      </p>
 
       <!-- Share button -->
-      <button id="shareBtn" class="bg-orange-500 hover:bg-orange-600 py-2 px-6 rounded-full font-bold mb-4">📤 Share My Wish</button>
+      <button
+        id="shareBtn"
+        class="bg-orange-500 hover:bg-orange-600 py-2 px-6 rounded-full font-bold mb-4"
+      >
+        📤 Share My Wish
+      </button>
 
       <!-- Section for “Create your own…” + Affiliate Box -->
       <div class="bg-white bg-opacity-20 rounded-xl p-4">
-        <p class="text-sm text-yellow-200 mb-2">💫 Create your own viral Diwali page</p>
-        <input id="yourName" type="text" placeholder="Enter your name"
-               class="text-center w-full rounded-lg p-2 text-black outline-none mb-2" />
-        <button id="generateLink" class="bg-green-500 hover:bg-green-600 text-white w-full py-2 rounded-lg font-semibold">🎇 Generate My Link</button>
+        <p class="text-sm text-yellow-200 mb-2">
+          💫 Create your own viral Diwali page
+        </p>
+        <input
+          id="yourName"
+          type="text"
+          placeholder="Enter your name"
+          class="text-center w-full rounded-lg p-2 text-black outline-none mb-2"
+        />
+        <button
+          id="generateLink"
+          class="bg-green-500 hover:bg-green-600 text-white w-full py-2 rounded-lg font-semibold"
+        >
+          🎇 Generate My Link
+        </button>
 
         <div id="shareLinks" class="hidden mt-3">
-          <a id="whatsappShare" target="_blank" class="block bg-green-600 text-white py-2 rounded-lg mb-2">📱 Share on WhatsApp</a>
-          <button id="copyLink" class="block bg-blue-600 text-white w-full py-2 rounded-lg">📋 Copy Link</button>
+          <a
+            id="whatsappShare"
+            target="_blank"
+            class="block bg-green-600 text-white py-2 rounded-lg mb-2"
+            >📱 Share on WhatsApp</a
+          >
+          <button
+            id="copyLink"
+            class="block bg-blue-600 text-white w-full py-2 rounded-lg"
+          >
+            📋 Copy Link
+          </button>
         </div>
 
         <!-- Affiliate Gift Picks (hidden until link generation) -->
         <div id="affiliateBox" class="hidden">
-          <h3 class="text-sm font-semibold mb-2 text-yellow-200">🎁 Diwali Gift Picks</h3>
+          <h3 class="text-sm font-semibold mb-2 text-yellow-200">
+            🎁 Diwali Gift Picks
+          </h3>
           <div id="giftLinks" class="grid grid-cols-1 gap-2"></div>
         </div>
       </div>
@@ -262,8 +323,15 @@
 
     <!-- Start Screen -->
     <div id="startScreen">
-      <h2 class="text-3xl font-bold mb-4 glow-text">🪔 Tap to Light the Diyas 🪔</h2>
-      <button id="startBtn" class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 px-6 rounded-full">✨ Start Celebration</button>
+      <h2 class="text-3xl font-bold mb-4 glow-text">
+        🪔 Tap to Light the Diyas 🪔
+      </h2>
+      <button
+        id="startBtn"
+        class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 px-6 rounded-full"
+      >
+        ✨ Start Celebration
+      </button>
     </div>
 
     <!-- Audio elements -->
@@ -275,65 +343,99 @@
     <script>
       // === SECTION: Initial Setup ===
       const params = new URLSearchParams(window.location.search);
-      const from = params.get('from') || 'Your Friend';
-      document.getElementById('nameDisplay').textContent = `From, ${from} 🪔`;
+      const from = params.get("from") || "Your Friend";
+      document.getElementById("nameDisplay").textContent = `From, ${from} 🪔`;
 
-      const bgMusic = document.getElementById('bgMusic');
-      const crackerSound = document.getElementById('crackerSound');
-      const startScreen = document.getElementById('startScreen');
-      const mainCard = document.getElementById('mainCard');
+      const bgMusic = document.getElementById("bgMusic");
+      const crackerSound = document.getElementById("crackerSound");
+      const startScreen = document.getElementById("startScreen");
+      const mainCard = document.getElementById("mainCard");
 
       // === SECTION: Affiliate Gifts Data ===
       const AFFILIATE_GIFTS = [
-        { title: 'LED Fairy Lights 10m', url: 'https://amzn.to/YOUR_AFF_LINK_1', img: 'https://via.placeholder.com/300x200?text=Fairy+Lights' },
-        { title: 'Handmade Clay Diyas (Set of 10)', url: 'https://amzn.to/YOUR_AFF_LINK_2', img: 'https://via.placeholder.com/300x200?text=Clay+Diyas' },
-        { title: 'Premium Sweets Box', url: 'https://amzn.to/YOUR_AFF_LINK_3', img: 'https://via.placeholder.com/300x200?text=Sweets+Box' },
-        { title: 'Scented Candle Gift Set', url: 'https://amzn.to/YOUR_AFF_LINK_4', img: 'https://via.placeholder.com/300x200?text=Candle+Set' },
-        { title: 'Home Rangoli Kit', url: 'https://amzn.to/YOUR_AFF_LINK_5', img: 'https://via.placeholder.com/300x200?text=Rangoli+Kit' }
+        {
+          title: "LED Fairy Lights 10m",
+          url: "https://amzn.to/YOUR_AFF_LINK_1",
+          img: "https://via.placeholder.com/300x200?text=Fairy+Lights",
+        },
+        {
+          title: "Handmade Clay Diyas (Set of 10)",
+          url: "https://amzn.to/YOUR_AFF_LINK_2",
+          img: "https://via.placeholder.com/300x200?text=Clay+Diyas",
+        },
+        {
+          title: "Premium Sweets Box",
+          url: "https://amzn.to/YOUR_AFF_LINK_3",
+          img: "https://via.placeholder.com/300x200?text=Sweets+Box",
+        },
+        {
+          title: "Scented Candle Gift Set",
+          url: "https://amzn.to/YOUR_AFF_LINK_4",
+          img: "https://via.placeholder.com/300x200?text=Candle+Set",
+        },
+        {
+          title: "Home Rangoli Kit",
+          url: "https://amzn.to/YOUR_AFF_LINK_5",
+          img: "https://via.placeholder.com/300x200?text=Rangoli+Kit",
+        },
       ];
 
       // === SECTION: Function to Render Affiliate Gifts ===
       function renderAffiliateGifts() {
-        const shuffled = AFFILIATE_GIFTS.sort(() => 0.5 - Math.random()).slice(0, 3);
-        const container = document.getElementById('giftLinks');
-        container.innerHTML = shuffled.map(g => `
+        const shuffled = AFFILIATE_GIFTS.sort(() => 0.5 - Math.random()).slice(
+          0,
+          3
+        );
+        const container = document.getElementById("giftLinks");
+        container.innerHTML = shuffled
+          .map(
+            (g) => `
           <a href="${g.url}" target="_blank" class="block">
             <img src="${g.img}" alt="${g.title}" class="mb-1" />
             <span class="text-sm font-semibold text-black bg-yellow-200 rounded-lg inline-block px-2 py-1">${g.title}</span>
           </a>
-        `).join('');
-        document.getElementById('affiliateBox').classList.remove('hidden');
+        `
+          )
+          .join("");
+        document.getElementById("affiliateBox").classList.remove("hidden");
       }
 
       // === SECTION: Link Generation & Share Logic ===
-      document.getElementById('generateLink').addEventListener('click', () => {
-        const name = document.getElementById('yourName').value.trim();
+      document.getElementById("generateLink").addEventListener("click", () => {
+        const name = document.getElementById("yourName").value.trim();
         if (!name) {
-          alert('Enter your name!');
+          alert("Enter your name!");
           return;
         }
-        const link = `${window.location.origin}?from=${encodeURIComponent(name)}`;
+        const link = `${window.location.origin}?from=${encodeURIComponent(
+          name
+        )}`;
 
-        document.getElementById('shareLinks').classList.remove('hidden');
+        document.getElementById("shareLinks").classList.remove("hidden");
         renderAffiliateGifts();
 
-        const giftTitles = AFFILIATE_GIFTS.sort(() => 0.5 - Math.random()).slice(0,3).map(g => g.title).join(' | ');
+        const giftTitles = AFFILIATE_GIFTS.sort(() => 0.5 - Math.random())
+          .slice(0, 3)
+          .map((g) => g.title)
+          .join(" | ");
         const waMessage = `🪔 Happy Diwali! ${name} sends you wishes 🎇
 Check these gifts: ${giftTitles}
 Tap 👉 ${link}`;
 
-        document.getElementById('whatsappShare').href = `https://wa.me/?text=${encodeURIComponent(waMessage)}`;
-        document.getElementById('copyLink').onclick = () => {
+        document.getElementById(
+          "whatsappShare"
+        ).href = `https://wa.me/?text=${encodeURIComponent(waMessage)}`;
+        document.getElementById("copyLink").onclick = () => {
           navigator.clipboard.writeText(link);
           triggerConfetti();
-          alert('Link copied! Share your page 🎇');
+          alert("Link copied! Share your page 🎇");
         };
       });
 
       // === SECTION: Start Button Logic ===
-      document.getElementById('startBtn').addEventListener('click', () => {
-        startScreen.style.display = 'none';
-        mainCard.style.display = 'block';
+      document.getElementById("startBtn").addEventListener("click", () => {
+        startScreen.style.display = "none";
+        mainCard.style.display = "block";
         bgMusic.play();
         crackerSound.play();
         startFireworks();
@@ -345,7 +447,11 @@ Tap 👉 ${link}`;
         const duration = 2000;
         const end = Date.now() + duration;
         (function frame() {
-          confetti({ particleCount: 5, spread: 80, origin: { x: Math.random(), y: Math.random() - 0.2 } });
+          confetti({
+            particleCount: 5,
+            spread: 80,
+            origin: { x: Math.random(), y: Math.random() - 0.2 },
+          });
           if (Date.now() < end) {
             requestAnimationFrame(frame);
           }
@@ -354,8 +460,8 @@ Tap 👉 ${link}`;
 
       // === SECTION: Fireworks Canvas Logic ===
       function startFireworks() {
-        const canvas = document.getElementById('fireworks');
-        const ctx = canvas.getContext('2d');
+        const canvas = document.getElementById("fireworks");
+        const ctx = canvas.getContext("2d");
         canvas.width = window.innerWidth;
         canvas.height = window.innerHeight;
         let particles = [];
@@ -369,12 +475,12 @@ Tap 👉 ${link}`;
           this.speedY = Math.random() * 5 - 2.5;
           this.alpha = 1;
         }
-        Particle.prototype.update = function() {
+        Particle.prototype.update = function () {
           this.x += this.speedX;
           this.y += this.speedY;
           this.alpha -= 0.01;
         };
-        Particle.prototype.draw = function() {
+        Particle.prototype.draw = function () {
           ctx.globalAlpha = this.alpha;
           ctx.fillStyle = this.color;
           ctx.beginPath();
@@ -384,14 +490,16 @@ Tap 👉 ${link}`;
 
         function loop() {
           requestAnimationFrame(loop);
-          ctx.fillStyle = 'rgba(0,0,0,0.2)';
+          ctx.fillStyle = "rgba(0,0,0,0.2)";
           ctx.fillRect(0, 0, canvas.width, canvas.height);
 
           if (Math.random() < 0.05) {
             const x = Math.random() * canvas.width;
             const y = Math.random() * canvas.height * 0.5;
             for (let i = 0; i < 60; i++) {
-              particles.push(new Particle(x, y, `hsl(${Math.random()*360},100%,60%)`));
+              particles.push(
+                new Particle(x, y, `hsl(${Math.random() * 360},100%,60%)`)
+              );
             }
           }
           particles.forEach((p, i) => {
